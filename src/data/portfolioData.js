@@ -25,42 +25,8 @@ export const PROJECT_FILTERS = [
 
 export const PROJECTS = [
   {
-    id: 'campusbuddy',
-    index: '01',
-    title: 'CampusBuddy',
-    subtitle: 'School Management System',
-    category: 'webapp',
-    categoryLabel: 'Web App · EdTech',
-    year: 'Live Portal',
-    liveUrl: 'https://campusbuddy-edu.vercel.app/',
-    displayUrl: 'campusbuddy-edu.vercel.app',
-    repoUrl: null,
-    accent: '#E0B467',
-    surfaceTint: 'rgba(224, 180, 103, 0.09)',
-    summary:
-      'A unified school management portal interface (branded live as SchoolBuddy) combining academics, attendance, fees, bus transport, and circulars behind a clean split-screen entry experience.',
-    detailedOverview:
-      'The live application opens with a high-contrast two-column layout: a dark navy orientation panel outlining core modules—Real-time Attendance, Academic Portal, and Multi-Role Access—paired with a focused light-surface sign-in card for school workspaces, parents, and platform administrators.',
-    verifiedHighlights: [
-      'Split-screen authentication layout separating module context from the sign-in form',
-      'Clear pathways for School Portal, Parent Portal, and Platform Super Admin Console',
-      'High-contrast typography using Inter with clear form hierarchy and password visibility toggle',
-      'Covers core workflows listed on the portal: attendance, marks & grades, fees, transport, and circulars',
-    ],
-    contribution:
-      'Deployed live on Vercel; public source repository is not linked on GitHub, so only verified front-facing UI structure and portal presentation are described here.',
-    technologies: ['Vite', 'JavaScript', 'CSS', 'Vercel'],
-    images: [
-      {
-        src: '/screenshots/campusbuddy.webp',
-        alt: 'CampusBuddy (SchoolBuddy) live split-screen portal login interface',
-        caption: 'Live Portal Entry — Split-screen overview & sign-in flow',
-      },
-    ],
-  },
-  {
     id: 'cherrygold',
-    index: '02',
+    index: '01',
     title: 'Cherry Gold Interiors',
     subtitle: 'Interior Design Website',
     category: 'website',
@@ -99,7 +65,7 @@ export const PROJECTS = [
   },
   {
     id: 'cryptionk',
-    index: '03',
+    index: '02',
     title: 'CryptionK',
     subtitle: 'Web3 Intelligence Platform',
     category: 'webapp',
@@ -128,6 +94,40 @@ export const PROJECTS = [
         src: '/screenshots/cryptionk.webp',
         alt: 'CryptionK live hero section with Private Market Intelligence headline and navigation',
         caption: 'Live Hero — Clean market intelligence layout (overlays dismissed for preview)',
+      },
+    ],
+  },
+  {
+    id: 'campusbuddy',
+    index: '03',
+    title: 'CampusBuddy',
+    subtitle: 'School Management System',
+    category: 'webapp',
+    categoryLabel: 'Web App · EdTech',
+    year: 'Live Portal',
+    liveUrl: 'https://campusbuddy-edu.vercel.app/',
+    displayUrl: 'campusbuddy-edu.vercel.app',
+    repoUrl: null,
+    accent: '#E0B467',
+    surfaceTint: 'rgba(224, 180, 103, 0.09)',
+    summary:
+      'A unified school management portal interface (branded live as SchoolBuddy) combining academics, attendance, fees, bus transport, and circulars behind a clean split-screen entry experience.',
+    detailedOverview:
+      'The live application opens with a high-contrast two-column layout: a dark navy orientation panel outlining core modules—Real-time Attendance, Academic Portal, and Multi-Role Access—paired with a focused light-surface sign-in card for school workspaces, parents, and platform administrators.',
+    verifiedHighlights: [
+      'Split-screen authentication layout separating module context from the sign-in form',
+      'Clear pathways for School Portal, Parent Portal, and Platform Super Admin Console',
+      'High-contrast typography using Inter with clear form hierarchy and password visibility toggle',
+      'Covers core workflows listed on the portal: attendance, marks & grades, fees, transport, and circulars',
+    ],
+    contribution:
+      'Built with the MERN stack (MongoDB, Express.js, React.js, Node.js) and deployed live on Vercel. Public source repository is not linked on GitHub.',
+    technologies: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Vite', 'Vercel'],
+    images: [
+      {
+        src: '/screenshots/campusbuddy.webp',
+        alt: 'CampusBuddy (SchoolBuddy) live split-screen portal login interface',
+        caption: 'Live Portal Entry — Split-screen overview & sign-in flow',
       },
     ],
   },
@@ -213,35 +213,54 @@ export const DESIGN_PRINCIPLES = [
 
 export const SKILL_GROUPS = [
   {
-    label: '01 / Core Web',
-    title: 'Languages & Markup',
-    items: [
-      { name: 'HTML', note: 'Semantic structure & accessible landmarks' },
-      { name: 'CSS', note: 'Flexbox, Grid, transitions & custom styling' },
-      { name: 'JavaScript', note: 'DOM interaction, ES6+ & UI state logic' },
-    ],
+    id: 'programming',
+    index: '01',
+    title: 'Programming',
+    span: 'lg:col-span-4',
+    subtitle: 'Core logic & problem solving',
+    items: ['C++', 'JavaScript (ES6+)'],
   },
   {
-    label: '02 / Interface Stack',
-    title: 'Frameworks & Styling',
-    items: [
-      { name: 'React', note: 'Reusable components & interactive views' },
-      { name: 'Tailwind CSS', note: 'Utility-first systems & consistent spacing' },
-    ],
+    id: 'frontend',
+    index: '02',
+    title: 'Frontend Development',
+    span: 'lg:col-span-8',
+    subtitle: 'Responsive interfaces with a focus on layout, typography & usability',
+    items: ['HTML5', 'CSS3', 'React.js', 'Tailwind CSS'],
+    highlight: true,
   },
   {
-    label: '03 / Design Craft',
-    title: 'Visual & Layout Foundations',
-    items: [
-      { name: 'Responsive Web Design', note: 'Mobile-first adaptation across viewports' },
-      { name: 'UI Layout & Visual Design', note: 'Typography, hierarchy, balance & polish' },
-    ],
+    id: 'backend',
+    index: '03',
+    title: 'Backend & APIs',
+    span: 'lg:col-span-7',
+    subtitle: 'Server-side architecture, authentication & structured data flows',
+    items: ['Node.js', 'Express.js', 'REST APIs', 'JWT Authentication', 'CRUD Operations'],
   },
   {
-    label: '04 / Workflow',
-    title: 'Version Control',
-    items: [
-      { name: 'Git & GitHub', note: 'Source tracking, branches & project publishing' },
-    ],
+    id: 'databases',
+    index: '04',
+    title: 'Databases',
+    span: 'lg:col-span-5',
+    subtitle: 'Relational & document data modeling',
+    items: ['SQL', 'PostgreSQL', 'MongoDB'],
+  },
+  {
+    id: 'testing',
+    index: '05',
+    title: 'Testing & Debugging',
+    span: 'lg:col-span-4',
+    subtitle: 'API verification & request inspection',
+    items: ['Postman'],
+  },
+  {
+    id: 'tools',
+    index: '06',
+    title: 'Developer Tools',
+    span: 'lg:col-span-8',
+    subtitle: 'Version control & modern AI-assisted workflows',
+    items: ['Git', 'GitHub'],
+    secondaryLabel: 'AI & Productivity',
+    secondaryItems: ['ChatGPT', 'Claude', 'GitHub Copilot', 'Antigravity'],
   },
 ];
